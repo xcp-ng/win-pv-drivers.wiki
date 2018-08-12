@@ -15,3 +15,6 @@
     * https://www.globalsign.com/en/code-signing-certificate/ - EV certificate for 3 years ~ 950$
          * "an EV certificate will give you "immediate reputation with Microsoft SmartScreen", making it less likely for users to see random errors when they download signed executables from you."
          * "In particular, you won't be able to download the private key and certificate online; the private key will be provided to you on a USB token (SafeNet eToken 5100) that must be connected to your computer while making signatures."
+    * https://www.certum.eu/en/cert_offer_en_open_source_cs/
+         * Opensource Code Signing - 120€ incl. Hardware token
+         * EV Code Signing - 3years - ~1000€ incl. Hardware token
