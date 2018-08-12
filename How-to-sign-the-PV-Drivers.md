@@ -3,8 +3,7 @@
 * Quotes from this blogpost are marked with quotation marks
 
 # How to
-* What to sign (kernel modul)
-    * Installer
+* Knowledge for kernel module
     * "Starting with Windows Vista 64-bit, kernel modules must come with a properly-signed security catalog (CAT file)"
     * additionally "in the case of a boot-start driver you are supposed to embed the signature inside the SYS file itself"
     * "The part of Windows that checks signatures for driver package installation is apparently different from the part that checks signatures for loading kernel modules, and they each impose different requirements on the signature."
