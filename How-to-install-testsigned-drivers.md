@@ -11,12 +11,13 @@ Bcdedit.exe -set TESTSIGNING ON
 ```
 * reboot
 * now windows shows "Test mode" in the right corner (above the clock)
-* import cert into certstore (just double click on the *.pfx file), ~~accept the defaults~~
+* import cert into certstore ~~(just double click on the *.pfx file), accept the defaults~~
+    * start `mmc.exe`, add certificate "module" for local computer
     * there is an individual test cert (*.pfx file) for each driver
         * https://github.com/xcp-ng/win-xenbus/blob/master/src/xenbus.pfx
         * https://github.com/xcp-ng/win-xeniface/blob/master/src/xeniface.pfx
         * https://github.com/xcp-ng/win-xenvif/blob/master/src/xenvif.pfx
         * https://github.com/xcp-ng/win-xennet/blob/master/src/xennet.pfx
         * https://github.com/xcp-ng/win-xenvbd/blob/master/src/xenvbd.pfx
-    * "The test certificates ... must be added to the **Trusted Root Certification Authorities certificate store** AND the **Trusted Publishers certificate store**." [2]
-* install PV-tools as usual
+    * "The test certificates ... must be added to the _Trusted Root Certification Authorities certificate store_ **AND** the _Trusted Publishers certificate store_." [2]
+* start Setup.exe as usual
