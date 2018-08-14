@@ -20,4 +20,4 @@ Bcdedit.exe -set TESTSIGNING ON
         * https://github.com/xcp-ng/win-xennet/blob/master/src/xennet.pfx
         * https://github.com/xcp-ng/win-xenvbd/blob/master/src/xenvbd.pfx
     * "The test certificates ... must be added to the _Trusted Root Certification Authorities certificate store_ **AND** the _Trusted Publishers certificate store_." [2]
-* start Setup.exe as usual
+* install/update drivers
