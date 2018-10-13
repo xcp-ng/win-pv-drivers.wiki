@@ -3,7 +3,7 @@
 * http://wrogn.com/getting-a-kernel-mode-driver-signed-for-windows-10/  <-- the **definitive** guide!
 * Quotes from these blogposts are marked with quotation marks
 
-# Registration Step-by-step
+# Step-by-step
 1. Get an EV-Certificate to be able to [fully support modern Windows variants](https://docs.microsoft.com/en-us/windows-hardware/drivers/install/kernel-mode-code-signing-policy--windows-vista-and-later-).
     * EV-Certificates (Extended Validation) is ment for Organisation/Companies. a natural person can not get an EV-Certificate.
     * [EV Code Signing in the Cloud](https://en.sklep.certum.pl/data-safety/code-signing-certificates/ev-code-signing-na-simplysign.html) to avoid the hassle of using hardware tokens and be able to use it as an tool for the whole organisation
