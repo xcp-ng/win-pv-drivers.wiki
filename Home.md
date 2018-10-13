@@ -6,6 +6,7 @@ If you searching for **XCP-ng** knowledge, go to the [XCP-ng Wiki](https://githu
 
 # Driver Testing
 * [[How to install testsigned drivers]]
+* [[How to remove driverpackages]]
 
 # Driver Deployment to the public
 * [[How to sign the PV Drivers]]
