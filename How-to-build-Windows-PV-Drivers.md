@@ -12,5 +12,5 @@
 * [Visual Studio Community 2017](https://www.visualstudio.com/de/downloads/)
 * Windows 10 SDK
 * Windows 10 WDK
-    * IMPORTANT: WDK have to be the same version like SDK
+    * IMPORTANT: WDK have to be the same version as SDK
 
